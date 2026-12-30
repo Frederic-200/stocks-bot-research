@@ -1,0 +1,14 @@
+candidate,setting,test,cost_case,start,end,years,cagr_pct,max_dd_pct,mar,orders,trades,hold_cagr_pct,hold_max_dd_pct,hold_mar,pass,note
+AV,0.5,check1 long enough,ibkr,1985-02-04,2026-11-20,41.8,5.11,-27.6,0.185,85,43,8.62,-47.4,0.182,PASS,
+AV,0.5,check2 beats buy-and-hold,ibkr,1985-02-04,2026-11-20,41.8,5.11,-27.6,0.185,85,43,8.62,-47.4,0.182,PASS,
+AV,0.5,check6 without best 5% trades,ibkr,1985-02-04,2026-11-20,41.8,5.11,-27.6,0.185,85,43,8.62,-47.4,0.182,PASS,
+AV,0.5,check8 worst drop <= 25%,ibkr,1985-02-04,2026-11-20,41.8,5.11,-27.6,0.185,85,43,8.62,-47.4,0.182,FAIL,
+AV,0.5,check3 double costs,ibkr_x2,1985-02-04,2026-11-20,41.8,4.28,-28.2,0.152,85,43,8.62,-47.4,0.182,FAIL,
+AV,0.5,check4 after publication (2018-),ibkr,2018-01-02,2026-11-20,8.9,4.8,-19.2,0.25,23,12,10.32,-28.2,0.366,FAIL,
+AV,0.4,check5 setting,ibkr,1985-02-04,2026-11-20,41.8,5.67,-27.6,0.206,81,41,8.62,-47.4,0.182,PASS,
+AV,0.5,check5 setting,ibkr,1985-02-04,2026-11-20,41.8,5.11,-27.6,0.185,85,43,8.62,-47.4,0.182,PASS,
+AV,0.6,check5 setting,ibkr,1985-02-04,2026-11-20,41.8,4.89,-23.5,0.208,87,44,8.62,-47.4,0.182,PASS,
+AV,0.5,check7 Nasdaq-100,alpaca,2004-04-02,2026-11-20,22.6,10.13,-27.6,0.368,53,27,13.8,-53.4,0.258,PASS,"QQQM costs 251 USD: cannot buy whole at 100 USD, judged fractional"
+AV,0.5,check7 Non-US stocks,ibkr,2001-06-04,2026-11-20,25.5,2.84,-43.6,0.065,58,29,4.96,-57.5,0.086,FAIL,
+AV,0.5,info: Alpaca-like costs,alpaca,1985-02-04,2026-11-20,41.8,7.09,-33.2,0.214,85,43,10.36,-55.5,0.187,,not judged
+AV,0.5,"info: Alpaca-like, cash earns T-bills",alpaca,1985-02-04,2026-11-20,41.8,8.0,-33.2,0.241,85,43,10.36,-55.5,0.187,,not judged

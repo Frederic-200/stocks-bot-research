@@ -1,0 +1,5 @@
+# Used with Python 3.14, November 2026
+pandas==3.1.1
+numpy==2.5.5
+yfinance==1.8.0
+pytest==9.2.0

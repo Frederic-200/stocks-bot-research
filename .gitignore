@@ -1,0 +1,21 @@
+# Secrets: never commit real credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Downloaded prices, paper-account state and logs
+/data/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
